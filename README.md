@@ -1,6 +1,6 @@
 <div align="center">
 
-# Frida Test Bench
+# FridaTestBench
 
 **An Android playground for dynamic instrumentation, reverse engineering and application security testing.**
 
