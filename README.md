@@ -17,7 +17,7 @@
 
 Frida Test Bench is a purpose-built Android application for practicing and validating runtime instrumentation in a controlled environment. Instead of relying on third-party applications, use predictable, repeatable test cases covering Java/Kotlin APIs, native library loading, networking, cryptography, dynamic code loading, persistent storage and Android security mechanisms.
 
-The Material 3 dashboard displays the results of each diagnostic. Most checks run automatically at launch and can be rerun individually, making it easy to compare baseline behavior with instrumented behavior. URL-loading tests are triggered manually. Distinct Logcat messages help correlate runtime activity with the corresponding benchmark.
+The dashboard displays the results of each diagnostic. Most checks run automatically at launch and can be rerun individually, making it easy to compare baseline behavior with instrumented behavior. URL-loading tests are triggered manually. Distinct Logcat messages help correlate runtime activity with the corresponding benchmark.
 
 ## Features
 
@@ -148,11 +148,3 @@ npm test
 | App stack | Kotlin, Jetpack Compose, Material 3, C++/NDK, CMake |
 | Android build | Gradle, Android Gradle Plugin 8.13.2 |
 | Optional backend | Node.js 20+, Google Play Integrity API |
-
-## Security notice
-
-> **This application is intentionally designed for security testing, not production use.**
-
-Fixed cryptographic test material, exported components, debuggable builds, manifest flags and dummy data are deliberate fixtures. Root and emulator checks are heuristic rather than definitive. Keep the app in a controlled test environment, use only non-sensitive test data, and do not treat its diagnostics as production security controls. The app also makes external HTTPS requests as part of its network diagnostics.
-
-Use instrumentation only on applications and devices you own or are authorized to test.
